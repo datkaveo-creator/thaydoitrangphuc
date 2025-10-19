@@ -1,0 +1,7 @@
+{
+  "name": "THAY ĐỔI TRANG PHỤC AI - THẦY HỒ TẤN ĐẠT",
+  "description": "An application that uses AI to separate outfits from an image and allows users to virtually try them on different models with various customizable backgrounds, poses, and lighting effects.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
